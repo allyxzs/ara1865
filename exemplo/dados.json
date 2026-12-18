@@ -1,0 +1,30 @@
+{
+  "threshold": 20,
+  "kind": "all",
+  "items": [
+    {
+      "name": "Shanghai",
+      "place": "China",
+      "kind": "asia",
+      "value": 49.2,
+      "aux": 125,
+      "year": 1843
+    },
+    {
+      "name": "Singapore",
+      "place": "Singapore",
+      "kind": "asia",
+      "value": 39.0,
+      "aux": 67,
+      "year": 1819
+    },
+    {
+      "name": "Ningbo–Zhoushan",
+      "place": "China",
+      "kind": "asia",
+      "value": 35.3,
+      "aux": 191,
+      "year": 738
+    }
+  ]
+}
